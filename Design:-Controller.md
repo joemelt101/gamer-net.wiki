@@ -12,7 +12,7 @@ The controller will manage the connection between the view and the model. It wil
 This function generates a data object based on the set POST variables that will be consumed by the view it's generating via it's private generateView() function.
 
 \- generateView()
-This function will generate a view based on the page loaded. 
+This function will generate a view based on the page loaded.
 
 ###General Usage Example
 
