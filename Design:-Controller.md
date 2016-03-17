@@ -15,9 +15,28 @@ The controller will manage the connection between the view and the model. It wil
     ?>
 
 ####The Page Booter (engine/pagebooter.php)
-The page booter will be included in every page as above. The page's name is then parsed and used to find the controller for the page. Once the controller is found, it is created and told to initiate it's data. During this time, the controller will use POST and GET variables, along with the project model, to determine the data that it needs to return. Upon returning the data
+The page booter will be included in every page as above. The page's name is then parsed and used to find the controller for the page. Once the controller is found, it is created and told to initiate it's data. During this time, the controller will use POST and GET variables, along with the project model, to determine the data that it needs to return. When the controller finishes creating the view's data object, it then returns it to the page booter script. The page booter script then sets a "page global" variable called $data with the value that was returned. The booter script then proceeds to load the view via a require_once statement which loads in the context of the $data variable so it can use it.
+
+Script for Page Booter:
+
+    require_once('libs/helper_lib.php');
+    $controllerName = 'controllers/' . getCurrentPageName(false) . '_controller.php';
+    
+    //grab controller from specified file
+    require_once($controllerName);
+    
+    //initiate controller
+    $controller = new Controller();
+
+    //allow it to adjust data for view
+    $data = $controller->grabData();
+
+    //tell controller to show the view
+    require_once($controller->grabViewLocation());
 
 ####Controller Class:
+![Controller Class Image](http://i1159.photobucket.com/albums/p638/joemelt102/ControllerClassDiagram_zpstlnqiite.png)
+
 **initiateData()**:
 To keep the controller agnostic to the layout of the view, all communication from the controller to the view is done via a initiateData() function. The initiateData() function is where the controller will handle POST and GET variables - making the necessary calls to the model to process the inputs. Finally, it outputs the view specific data in its return statement.
 
