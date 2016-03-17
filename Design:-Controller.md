@@ -3,6 +3,8 @@
 ##Overview of Responsibilities
 The controller will manage the connection between the view and the model. It will coordinate all input from the view with the model's business logic and signal the creation of views. The controller file will be imported at the top of every loaded view and will populate the current view's data object based on the POST parameters passed to it. The POST parameters will include the command name with arguments passed after the command name in order to direct the controller to the proper functionality.
 
+The primary benefit of using a controller is to allow the view to be edited without needing to edit the controller with it - assuming the data it consumes and the events it fires remain the same. In other words, it decouples the view from the business logic.
+
 ##Diagrams
 ###Page Booting
 ![Page Booting Image](http://i1159.photobucket.com/albums/p638/joemelt102/Initiation_Sequence_zpsceivqoq5.png)
