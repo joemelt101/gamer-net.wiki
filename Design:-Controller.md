@@ -13,6 +13,7 @@ The controller will manage the connection between the view and the model. It wil
     <?php
         require_once('../rel/path/to/pagebooter.php')
     ?>
+Above is the code needed to load in a page for a given stub. For instance, if /index.php is requested by the client, index.php itself would only contain the above code. The page booter would then grab the name of the page ("index.php") and convert it to ("controllers/index_controller.php"). It would then construct the Controller class defined in that class and execute as diagrammed above and explained below.
 
 ####The Page Booter (engine/pagebooter.php)
 The page booter will be included in every page as above. The page's name is then parsed and used to find the controller for the page. Once the controller is found, it is created and told to initiate it's data. During this time, the controller will use POST and GET variables, along with the project model, to determine the data that it needs to return. When the controller finishes creating the view's data object, it then returns it to the page booter script. The page booter script then sets a "page global" variable called $data with the value that was returned. The booter script then proceeds to load the view via a require_once statement which loads in the context of the $data variable so it can use it.
