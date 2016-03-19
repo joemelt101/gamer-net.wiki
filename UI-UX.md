@@ -1,4 +1,7 @@
-# User Interface
+# User Interface and User Experience
+
+***
+## User Interface
 ### Landing Page
 
 ### Login
@@ -10,22 +13,11 @@
 ### Friends' Page
 
 ### Menu
-* Near You 
 
-asdasdasd
-
-* Messages Page
-
-Messages blabla
-
-* Inbox
-
-ASDasdasdasdas
-
-* Messages
-
-asdasdasdasfsaf
-
+#### Messages Page
+###### Messages
+###### Inbox
+###### Message Thread
 
 ***
-# User Experience
+## User Experience
