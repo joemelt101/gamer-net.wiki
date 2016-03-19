@@ -22,6 +22,8 @@ The login banner will always stay atop the page, catered to returning members to
 ### User Page
 The main part of users' experience will come from interaction with the dashboard, whether it is a player's own or a [potential] friend/other user. 
 
+![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0832_zpsc3jmoiq9.jpg)
+
 ### Friends' Page
 
 ### Menu
