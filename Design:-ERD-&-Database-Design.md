@@ -45,5 +45,5 @@
      **The Location table will hold user location data. When an account is created a user will be prompted to enter various location data. This will be later queried to find users based on location, such as users that live in Columbia, MO.**
 
 ## ERD (created using phpmyadmin)
-![](http://imgur.com/9nEevL7)
+[Imgur](http://i.imgur.com/9nEevL7.png)
 
