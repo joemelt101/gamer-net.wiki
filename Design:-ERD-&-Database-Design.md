@@ -12,13 +12,16 @@
      7. availabilty
      8. is_admin
 
-< The User table will hold all data related to the user. After account creation a user is assigned a unique id and allocated space in our database.>
+     **The User table will hold all data related to the user. After account creation a user is assigned a unique id and allocated space in our database.**
 
 * Friend
      1. user_id (PK/FK)
      2. friend_id 
      3. accepted
      4. blocked
+
+     **The Friend table will hold all of our users friend requests. After a user requests to be friends with another user a row in the table is created for that particular request. The accept flag of the "send-ee" is always 1, once the receiver has accept the request his flag is also set. Or system will check which requests both have flags set and display your friends..**
+
 
 * Game
      1. developer
