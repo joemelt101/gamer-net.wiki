@@ -3,11 +3,19 @@
 ## User Interface
 ### Landing Page
 
+Gamer-Net will be a continuously growing network of friends connecting with friends with like interests, specifically games, whether they are video, table top, cards, and more. The design will be implemented in a web interface in a manner that is simple, clean, and easy to navigate. There are slightly different experiences for guests and registered members. Guests will be able to see games in play, check out the general site, and explore just enough to see the value in becoming a member. Registered users will enjoy the full experience of the Gamer-Net network from connecting with friends, personalization and customization, and game and location searching.
+
 ### Login
 
+The login interface will be the portal between general guest browsing and a registered member's social experience. A potential member logging in will be presented with fields, prompting for username and password. In order to check credentials, error messages and flags will be presented if input is incorrect/does not match an entry within our database (that username+password combination does not exist). After successful login, a user will be taken to his/her dashboard, where main interaction with Gamer-Net and its users will take place.  
+
 ### Guest UI
+The guest user interface will provide a preview of the fun and interaction one may partake in after registering with Gamer-Net. It will incorporate a limited "find players near you (a location)," a "most popular games," and a general introduction sections to convince potential users to join. 
+
+The login banner will always stay atop the page, catered to returning members to automatically login to see their information.
 
 ### User Page
+The main part of users' experience will come from interaction with the dashboard, whether it is a player's own or a [potential] friend/other user. 
 
 ### Friends' Page
 
@@ -19,10 +27,20 @@ The menu will incorporate a 'Players Near You' option. Clicking on this will tak
 
 #### Messages Page
 
+<<<<<<< Updated upstream
+=======
+One aspect of interactivity comes from one-on-one interaction with each other user and building relationships. To do that, Gamer-Net incorporates a personal (private) messaging system that users may use with other players after mutual friend acceptance has been established. This is presented as such:
+
+>>>>>>> Stashed changes
 ###### Messages
 
 ###### Inbox
 
+<<<<<<< Updated upstream
+=======
+When landing at the messages area, users land on their messages in an inbox format.
+
+>>>>>>> Stashed changes
 ###### Message Thread
 
 ***
