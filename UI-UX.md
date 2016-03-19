@@ -3,10 +3,29 @@
 
 ### Login
 
-### Logged
+### Guest UI
 
-![](https://drive.google.com/open?id=0B5mnB0wtgqU_ZmQ4UkZNS0lWeWc)
+### User Page
 
-![image](https://drive.google.com/open?id=0B5mnB0wtgqU_Q1FLN0Vwa0RJeVk)
+### Friends' Page
+
+### Menu
+* Near You 
+
+asdasdasd
+
+* Messages Page
+
+Messages blabla
+
+* Inbox
+
+ASDasdasdasdas
+
+* Messages
+
+asdasdasdasfsaf
+
+
 ***
 # User Experience
