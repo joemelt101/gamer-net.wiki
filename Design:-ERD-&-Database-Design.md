@@ -11,8 +11,8 @@
      6. age
      7. availabilty
      8. is_admin
-
-     **The User table will hold all data related to the user. After account creation a user is assigned a unique id and allocated space in our database.**
+    
+      **The User table will hold all data related to the user. After account creation a user is assigned a unique id and allocated space in our database.**
 
 * Friend
      1. user_id (PK/FK)
