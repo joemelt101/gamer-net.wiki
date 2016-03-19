@@ -31,11 +31,10 @@ One aspect of interactivity comes from one-on-one interaction with each other us
 ###### Messages
 
 ###### Inbox
-
-
-When landing at the messages area, users land on their messages in an inbox format.
+When landing at the messages section, users land on their messages in an inbox format. Users will see list of all messages that contain information such as with user each message is from, a message snippet to give brief context of previous conversations, and date.
 
 ###### Message Thread
+After selecting a message, users will be presented a page that shows full conversation history between that user and the particular chosen friend's message in a back-and-forth threaded view. For At the bottom, a dialog input box allows users to post a reply, adding to the conversation thread and providing the interactivity of a personal messaging system. 
 
 ***
 ## User Experience
