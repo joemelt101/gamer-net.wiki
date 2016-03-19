@@ -29,24 +29,26 @@ The main part of users' experience will come from interaction with the dashboard
 Description of friends page.
 
 ## Menu
-The user interface of a user who has successfully logged in will display top bar menu that will list several options. 
+The user interface of a user who has successfully logged in will display top bar menu that will list several options. Each of these options is a link to each of the following items:
+* Logo/Home Button
+* Players Near You
+* Settings
+* Logout 
+
 
 ### Players Near You
 The menu will incorporate a 'Players Near You' option. Clicking on this will take the user, through an asynchronous call to a page with a map. This map will provide a visualization of a given radius from the user's location, and a list of gamer-net users (friends or not) within that radius that have listed the same games.
 
 ### Messages
-One aspect of interactivity comes from one-on-one interaction with each other user and building relationships. To do that, Gamer-Net incorporates a personal (private) messaging system that users may use with other players after mutual friend acceptance has been established. This is presented as such:
+One aspect of interactivity comes from one-on-one interaction with each other user and building relationships. To do that, Gamer-Net incorporates a personal (private) messaging system that users may use with other players after mutual friend acceptance has been established. This is presented through an inbox menu which, in turn, leads to a user's individual messages with other users.
 
-#### Inbox
+##### Inbox
 When landing at the messages section, users land on their messages in an inbox format. Users will see list of all messages that contain information such as with user each message is from, a message snippet to give brief context of previous conversations, and date.
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0822_zpsru6xnhew.jpg)
 
-#### Message Thread
+##### Message Thread
 After selecting a message, users will be presented a page that shows full conversation history between that user and the particular chosen friend's message in a back-and-forth threaded view. For At the bottom, a dialog input box allows users to post a reply, adding to the conversation thread and providing the interactivity of a personal messaging system. 
-
-When landing at the messages area, users land on their messages in an inbox format.
-![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0822_zpsru6xnhew.jpg)
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0824_zpslxuxcl7b.jpg)
 
