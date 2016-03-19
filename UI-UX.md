@@ -1,3 +1,4 @@
+#Gamer-Net
 #User Interface and User Experience
 This page includes a description of our project's user interface and intended user experience.
 
@@ -53,8 +54,14 @@ After selecting a message, users will be presented a page that shows full conver
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0824_zpslxuxcl7b.jpg)
 
 ### Settings
-The settings option of the menu will allow users to configure items of their pofile page and delete their profile.
+The settings option of the menu will allow users to configure items of their profile page and even delete their profile. 
 
 
 ## User Experience
 User experience mostly focuses in encouraging user sign up as it 
+
+## Potential Further Development
+* Other personalization features 
+* Customizable location find radius range
+* Change between predefined themes
+* Picture/avatar modification
