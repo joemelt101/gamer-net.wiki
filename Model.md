@@ -8,11 +8,11 @@ The model php classes will be using Laravel 5.2's Eloquent. Laravel is a free, o
 PHP Class Example
 
     <?php
-      namespace App;
-      use Illuminate\Foundation\Auth\User as Authenticatable;
+    namespace App;
+    use Illuminate\Foundation\Auth\User as Authenticatable;
 
-      class User extends Authenticatable
-      {
+    class User extends Authenticatable
+    {
         protected $fillable = [
           'name', 'email', 'password',
         ];
@@ -20,4 +20,4 @@ PHP Class Example
         protected $hidden = [
           'password', 'remember_token',
         ];
-      }
+    }
