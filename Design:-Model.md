@@ -5,7 +5,7 @@ The model will be responsible for storing and distributing all the big data of t
 ##Design
 The model php classes will be using Laravel 5.2's Eloquent. Laravel is a free, open-source PHP framework that helps with development of model-view-controller websites. Eloquent ORM (object-relational-mapping) is used for interaction with the database and allows us to perform database queries in a way that feels like object oriented programming.
 
-PHP Class Example
+Model Class With Eloquent Example
 
     <?php
     namespace App;
@@ -13,6 +13,10 @@ PHP Class Example
 
     class User extends Authenticatable
     {
+        protected $table = 'user';
+        protected $primaryKey = 'user_id';
+        public $timestamps = false;
+
         protected $fillable = [
           'name', 'email', 'password',
         ];
@@ -21,3 +25,25 @@ PHP Class Example
           'password', 'remember_token',
         ];
     }
+
+Note that in the above example I specified a custom table called 'user', by default, eloquent uses the table that is the model's name (in lowercase) in plural form, so if I did not specify the table, eloquent would assume the name of the table in our database is 'users', but in our database we did not use plural form for any of the tables. We may change this for simplicity.
+
+Eloquent also assumes that tables have a primary auto incrementing key called 'id'. Our database has an auto incrementing key for the user, but it is named 'user_id', which is why the above code sets the $primaryKey variable. In addition to the assumption of the primary key, eloquent assumes 'created_at' and 'updated_at' columns to exist in our database tables. This is a nice feature, and we will probably take advantage of it, but currently the database does not have these columns which is why the $timestamps variable exists and is set to false.
+
+Probably the most important part of the model is the actual connection to the database. Usually to connect to a database with php you have to do something like this:
+
+    <?php
+        $servername = "localhost";
+        $username = "username";
+        $password = "password";
+
+        // Create connection
+        $conn = new mysqli($servername, $username, $password);
+
+        // Check connection
+        if ($conn->connect_error) {
+            die("Connection failed: " . $conn->connect_error);
+        } 
+        echo "Connected successfully";
+    ?>
+
