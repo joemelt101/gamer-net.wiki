@@ -25,7 +25,8 @@ The main part of users' experience will come from interaction with the dashboard
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0832_zpsc3jmoiq9.jpg)
 
-## Friends' Page
+## Friends Page
+Description of friends page.
 
 ## Menu
 The user interface of a user who has successfully logged in will display top bar menu that will list several options. 
@@ -36,24 +37,22 @@ The menu will incorporate a 'Players Near You' option. Clicking on this will tak
 ### Messages
 One aspect of interactivity comes from one-on-one interaction with each other user and building relationships. To do that, Gamer-Net incorporates a personal (private) messaging system that users may use with other players after mutual friend acceptance has been established. This is presented as such:
 
-**Inbox**
-
-###### Inbox
+#### Inbox
 When landing at the messages section, users land on their messages in an inbox format. Users will see list of all messages that contain information such as with user each message is from, a message snippet to give brief context of previous conversations, and date.
 
-###### Message Thread
+![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0822_zpsru6xnhew.jpg)
+
+#### Message Thread
 After selecting a message, users will be presented a page that shows full conversation history between that user and the particular chosen friend's message in a back-and-forth threaded view. For At the bottom, a dialog input box allows users to post a reply, adding to the conversation thread and providing the interactivity of a personal messaging system. 
 
 When landing at the messages area, users land on their messages in an inbox format.
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0822_zpsru6xnhew.jpg)
-
-**Messages**
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0824_zpslxuxcl7b.jpg)
 
 ### Settings
 The settings option of the menu will allow users to configure items of their pofile page and delete their profile.
 
-***
+
 ## User Experience
 User experience mostly focuses in encouraging user sign up as it 
