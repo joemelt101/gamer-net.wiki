@@ -47,3 +47,4 @@ Probably the most important part of the model is the actual connection to the da
         echo "Connected successfully";
     ?>
 
+But thanks to laravel, there is a .env file located on the server that stores all the database credentials, so we never have to worry about manually connecting to the database which is nice because we won't have to omit certain parts of our php code to keep our credentials safe. Also, the .env file is already part of .gitignore, so it won't be included in the github repository.
