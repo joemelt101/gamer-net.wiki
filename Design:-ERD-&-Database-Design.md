@@ -2,7 +2,7 @@
 ## ERD 
 [Imgur link  to ERD](http://i.imgur.com/9nEevL7.png)
 ## SQL
-`    -- phpMyAdmin SQL Dump
+`-- phpMyAdmin SQL Dump
 
 -- version 4.0.10deb1
 
@@ -379,7 +379,7 @@ ALTER TABLE `user_games`
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;`
-^ switch above to actual image, rather than link
+``
 ## Tables
 
 * User
