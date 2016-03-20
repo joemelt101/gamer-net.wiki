@@ -1,6 +1,8 @@
 # ERD & Database Design
 ## ERD 
-[Imgur link  to ERD](http://i.imgur.com/9nEevL7.png)
+
+![alt text](http://i.imgur.com/9nEevL7.png "Gamernet ERD")
+
 ## SQL
 ```
 
