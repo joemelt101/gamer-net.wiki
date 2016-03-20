@@ -57,13 +57,15 @@ The menu will incorporate a 'Players Near You' option. Clicking on this will tak
 One aspect of interactivity comes from one-on-one interaction with each other user and building relationships. To do that, Gamer-Net incorporates a personal (private) messaging system that users may use with other players after mutual friend acceptance has been established. This is presented through an inbox menu which, in turn, leads to a user's individual messages with other users.
 
 
-##### Inbox
+
+###### Inbox
 When landing at the messages section, users land on their messages in an inbox format. Users will see list of all messages that contain information such as with user each message is from, a message snippet to give brief context of previous conversations, and date.
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0822_zpsru6xnhew.jpg)
 
 
-##### Message Thread
+
+###### Message Thread
 After selecting a message, users will be presented a page that shows full conversation history between that user and the particular chosen friend's message in a back-and-forth threaded view. For At the bottom, a dialog input box allows users to post a reply, adding to the conversation thread and providing the interactivity of a personal messaging system. 
 
 ![](http://i1042.photobucket.com/albums/b422/cmartinezvillar/IMG_0824_zpslxuxcl7b.jpg)
@@ -84,3 +86,5 @@ The user interface design described in the *User Interface* is modelled in order
 * Customizable location find radius range
 * Change between predefined themes
 * Picture/avatar modification
+
+
