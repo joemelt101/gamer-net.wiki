@@ -1,6 +1,8 @@
 #Gamer-Net User Interface and User Experience
 This page includes a description of our project's user interface and intended user experience.
 
+## Design By
+Carlos and Ben
 
 ## Landing Page
 Gamer-Net will be a continuously growing network of friends connecting with friends with like interests, specifically games, whether they are video, table top, cards, and more. The design will be implemented in a web interface in a manner that is simple, clean, and easy to navigate. There are slightly different experiences for guests and registered members. Guests will be able to see games in play, check out the general site, and explore just enough to see the value in becoming a member. Registered users will enjoy the full experience of the Gamer-Net network from connecting with friends, personalization and customization, and game and location searching.
