@@ -16,7 +16,7 @@
 ### Database: By Arthur Martin and Homer Gaidarski
 1. [Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#erd)
 2. [Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#sql)
-3. [Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#tables)
+3. Implement DB and Seed Data: Completed
 
 ### User Interface: By Ben Liu and Carlos Martinez
 1. [Rendering Form Application Complete](https://github.com/joemelt101/gamer-net/wiki/UI-and--UX-Design)
