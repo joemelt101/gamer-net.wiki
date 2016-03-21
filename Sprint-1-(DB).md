@@ -1,31 +1,13 @@
+[Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#erd)
 
-### Finalize ERD
+[Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#sql)
 
-* Create whiteboard mock-up of Gamer-Net Database.
+[Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#tables)
 
-![alt text](http://i.imgur.com/rZkq0RR.jpg "White Board ERD")
+relevant pics
 
+![alt text](http://i.imgur.com/9nEevL7.png "Gamernet ERD") 
 
+![alt text](http://i.imgur.com/rZkq0RR.jpg "Gamernet ERD") 
 
-* Test both phpMyAdmin / MySQL Workbench and determine a suitable software to use for data entry and testing.
-
-
-
-### Create DDL
-
-* Use phpMyAdmin to dynamically create / update DDL for Gamer-Net DB.
-
-![alt text](http://i.imgur.com/9nEevL7.png "Gamernet ERD")
-
-### Implement DB / Seed data for development
-
-* Create Azure VM / DB 
-
-* Link DB to phpMyAdmin
-
-* Create seed data to user for queries and testing
-
-* Verify that queries are working properly
-
-* Create log-in information for each group member
-
+![alt text](http://i.imgur.com/d2g6Vg4.png "Gamernet ERD") 
