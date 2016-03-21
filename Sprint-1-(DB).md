@@ -1,8 +1,8 @@
-[Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#erd)
+[Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#erd)
 
-[Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#sql)
+[Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#sql)
 
-[Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#tables)
+[Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#tables)
 
 relevant pics
 
