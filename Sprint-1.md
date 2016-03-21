@@ -8,15 +8,18 @@
 - Meeting 5: Mar 21, 2016 || Lafferre, Room W2003 || 4:00-6:00pm || Attendees: Carlos, Art, Jared, Ben, Kean
 
 ## Links:
-### General
+### General: By Jared Melton
 1. Sprint Documentation (What you're reading)
 2. Azure is setup
 3. Organize GitHub Repo (This repo)
 
-### Database
+### Database: By Arthur Martin and Homer Gaidarski
 1. [Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#erd)
 2. [Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#sql)
 3. [Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#tables)
 
-### User Interface
-### Testing and Documentation
+### User Interface: By Ben Liu and Carlos Martinez
+1. [Rendering Form Application Complete](https://github.com/joemelt101/gamer-net/wiki/UI-and--UX-Design)
+
+### Testing and Documentation: By Kean Mattingly
+1. [Develop Testing Scenarios](https://github.com/joemelt101/gamer-net/wiki/Testing-Scenarios)
