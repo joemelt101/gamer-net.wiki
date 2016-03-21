@@ -14,9 +14,9 @@
 3. Organize GitHub Repo (This repo)
 
 ### Database
-1. [Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#erd)
-2. [Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#sql)
-3. [Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design#tables)
+1. [Finalize ERD](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#erd)
+2. [Create DDL](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#sql)
+3. [Implement DB / Seed Data](https://github.com/joemelt101/gamer-net/wiki/ERD-&-Database-Design/c82cf6659348bbe46450fd95c5c6a36fb1c45d38#tables)
 
 ### User Interface
 ### Testing and Documentation
