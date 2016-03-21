@@ -18,4 +18,4 @@
 1. Management of users / roles
 
 ### Testing and Documentation: By (name)
-1. Link to Sprint 1 information
+Link to Sprint 1 information
