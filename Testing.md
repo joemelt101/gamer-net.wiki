@@ -89,7 +89,7 @@ After the system has been updated, the tests listed above will be run through ag
  * Users have "current status" - yes
  * Game suggestions - no
  * Reputation - no
-*Non-functional
+* Non-functional
  * Easily navigated GUI - TBD
  * Scalable - TBD
  * Handles high volume of users with a 1 second response time - TBD
