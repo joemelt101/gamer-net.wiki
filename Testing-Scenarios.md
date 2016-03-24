@@ -1,3 +1,7 @@
+## Design by: Kean Mattingly
+
+***
+
 ## Integration Testing
 
 ***
@@ -47,9 +51,13 @@ Confirm that the view interacts correctly with the model
 
 ## Regression Testing
 
+***
+
 After the system has been updated, the tests listed above will be run through again to ensure that the new additions did not break or alter any of the old code.
 
 ## User Acceptance Testing
+
+***
 
 * A group of five or more individuals unfamiliar with the site or the workings thereof will be asked to navigate the site and do specific tasks such as:
  * Sign up
@@ -62,6 +70,8 @@ After the system has been updated, the tests listed above will be run through ag
 
 ## Unit Testing
 
+***
+
 * Use dummy data for the controller and model to operate on. Write out output before running tests and compare to make sure that the data output by the methods within the controller and model are the same as those that should be returned
 * Check what will happen if users have more than the max amount of friends
 * Check what will happen if users have written to much in a message/post
@@ -69,6 +79,9 @@ After the system has been updated, the tests listed above will be run through ag
 * Check what will happen if users have more than the max amount of games
 
 ## Verification
+
+***
+
 * Functional
  * About me - yes
  * Add friends - yes
@@ -100,5 +113,7 @@ After the system has been updated, the tests listed above will be run through ag
  * Passwords secured with hashing/salt - yes
 
 ## Validation
+
+***
 
  * TBD
