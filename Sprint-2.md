@@ -21,4 +21,4 @@
 1. Management of users / roles
 
 ### Testing and Documentation: (Done by Jared)
-Link to Sprint 1 information
+[Link to Sprint 1 information](http://cyberdyn3.centralus.cloudapp.azure.com/homer/gamer-net/login.php)
