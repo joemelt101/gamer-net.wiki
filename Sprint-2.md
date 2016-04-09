@@ -7,18 +7,18 @@
 - Meeting 4: 04-06-2016 || Lafferre W2003 || 2:00pm || Attendees: Homer, Art, Jared
 
 ## Links:
-### General: By (name)
+### General (Jared)
 1. Sprint Documentation (What you're reading)
 
-### Database: By (name)
+### Database (Homer)
 1. Write SQL statements into separate files
 
-### User Interface: By (name)
+### User Interface (Art, Kean, Jared, Carlos, Ben)
 1. Stub calls for all interactive elements of UI
 2. Begin UI elements for organizations
 
-### Other: By (name)
+### Other (Art and Homer)
 1. Management of users / roles
 
-### Testing and Documentation: By (name)
+### Testing and Documentation: (Done by Jared)
 Link to Sprint 1 information
