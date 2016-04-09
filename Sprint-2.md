@@ -18,7 +18,7 @@
 2. [Begin UI elements for organizations](http://cyberdyn3.centralus.cloudapp.azure.com/jared_work/gamer-net/index.php)
 
 ### Other (Art and Homer)
-1. Management of users / roles
+1. [Management of users / roles](http://cyberdyn3.centralus.cloudapp.azure.com/homer/gamer-net/login.php)
 
 ### Testing and Documentation: (Done by Jared)
-[Link to Sprint 1 information](http://cyberdyn3.centralus.cloudapp.azure.com/homer/gamer-net/login.php)
+Link to Sprint 1 information
