@@ -14,7 +14,7 @@
 1. [Write SQL Statements into Separate Files](https://github.com/joemelt101/gamer-net/wiki/Sprint-2)
 
 ### User Interface (Art, Kean, Jared, Carlos, Ben)
-1. Stub calls for all interactive elements of UI
+1. [Stub calls for all interactive elements of UI](http://cyberdyn3.centralus.cloudapp.azure.com/jared_work/gamer-)net/index.php
 2. Begin UI elements for organizations
 
 ### Other (Art and Homer)
