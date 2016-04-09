@@ -3,17 +3,17 @@
 None – this is a static webpage with links
 # Login Page 
 ## Stub Calls
-- User login(string email, string password)
-- User getLoggedInUserOrFail()
-- Picture of GUI
+User login(string email, string password)
+User getLoggedInUserOrFail()
+Picture of GUI
 # Registration Page
 ## Stub Calls
-- User getLoggedInUserOrFail()
-- User createAccount(string email1, string email2, string username, string password1, string password2)
-- Picture of GUI
+User getLoggedInUserOrFail()
+User createAccount(string email1, string email2, string username, string password1, string password2)
+Picture of GUI
 # Search Page (Currently Static Page Incomplete)
 ## Stub Calls
-- User getLoggedInUserOrFail()
+User getLoggedInUserOrFail()
 User
     + User[] search(string searchString, SearchType searchType)    
     + string getAlias()
