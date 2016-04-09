@@ -4,7 +4,7 @@
 - Meeting 1: 04-04-2016 || Lafferre W2003 || 3:00pm || Attendees: Homer, Art, Jared, Kean, Ben
 - Meeting 2: 04-06-2016 || Lafferre W2003 || 3:00pm || Attendees: Homer, Art, Jared, Kean, Carlos, Ben
 - Meeting 3: 04-06-2016 || Lafferre W2003 || 3:15pm || Attendees: Homer, Art, Jared, Kean, Carlos, Ben
-- Meeting 4: 04-06-2016 || Lafferre W2003 || 2:00pm || Attendees: Homer, Art, Jared
+- Meeting 4: 04-09-2016 || Lafferre W2003 || 2:00pm || Attendees: Homer, Art, Jared
 
 ## Links:
 ### General (Jared)
