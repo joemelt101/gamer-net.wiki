@@ -11,7 +11,8 @@
 1. Sprint Documentation (What you're reading)
 
 ### Database (Homer)
-1. [Write SQL Statements into Separate Files](https://github.com/joemelt101/gamer-net/wiki/SQL-Statements)
+1. [Write SQL Statements into Separate Files](https://github.com/joemelt101/gamer-net/tree/premaster/model/dml)
+2. [All in one file](https://github.com/joemelt101/gamer-net/wiki/SQL-Statements)
 
 ### User Interface (Art, Kean, Jared, Carlos, Ben)
 1. [(This is messy, recommend looking at Sprint 2 Submission) Stub calls for all interactive elements of UI](https://github.com/joemelt101/gamer-net/wiki/Application-Stub-Calls)
