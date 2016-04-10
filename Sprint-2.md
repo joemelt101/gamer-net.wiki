@@ -16,7 +16,7 @@
 
 ### User Interface (Art, Kean, Jared, Carlos, Ben)
 1. [(This is messy, recommend looking at Sprint 2 Submission) Stub calls for all interactive elements of UI](https://github.com/joemelt101/gamer-net/wiki/Application-Stub-Calls)
-2. [Begin UI elements for organizations](http://cyberdyn3.centralus.cloudapp.azure.com/homer/gamer-net/index.php)
+2. [Begin UI elements for organizations](http://cyberdyn3.centralus.cloudapp.azure.com/working/gamer-net/index.php)
 
 ### Other (Art and Homer)
 1. [Management of users / roles](http://cyberdyn3.centralus.cloudapp.azure.com/homer/gamer-net/register_page.php)
