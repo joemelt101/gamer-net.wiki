@@ -118,3 +118,11 @@ After the system has been updated, the tests listed above will be run through ag
 ***
 
  * TBD
+
+## Edge Cases
+
+***
+
+* A user inputs a zero character username
+* A user inputs a username with too many (defined as more than twenty) characters
+* A user inputs a password with too many (defined as more than twenty) characters
