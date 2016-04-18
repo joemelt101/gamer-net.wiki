@@ -2,15 +2,10 @@
 ## Overview
 The model will be responsible for storing and distributing all the big data of the system. It will provide function commands to the controller to execute MySQL statements and return the data in a convenient format (see below). The controller will not give direct SQL statements to the model to execute, the model is not just the database, but also the logic for performing database functions (select, insert, delete, etc.). Both AJAX calls and individual page controllers will use the same model.
 
-##Model Interface
-***********************
-/** Model Interface **/
-***********************
-Enum Status
-{
-    //1   , 0      , 2 << database
-    ONLINE, OFFLINE, BUSY;
-}
+## Model Interface
+```
+Enum Status {//1   , 0      , 2 << database
+    ONLINE, OFFLINE, BUSY;}
 Enum GameType
 {
     VIDEOGAME, NONVIDEOGAME;
@@ -74,11 +69,9 @@ Location
     + string setState(string newState)
     + string getZipCode()
     + string setZipCode(string newZipCode)
-
-*************************
-/** Session Interface **/
-*************************
-
+```
+## Session Interface
+```
 //PURPOSE: Attempts a login with given credentials and updates database to reflect login status as well as the session variable
 //RETURNS: A User object if success or null if failed
 User login(string email, string password)
@@ -98,30 +91,32 @@ User getUserFromUserID(userID id)
 //PURPOSE: Creates a user with the specified information
 //RETURNS: A user if success, null if failed
 User createAccount(string email1, string email2, string username, string password1, string password2)
+```
 
+#JavaScript AJAX Interface
+```
+int getCurrentUserID()
+string getCurrentUserAlias()
+bool setCurrentUserAlias(string alias)
+string getCurrentUserUserName(int userID)
+bool setCurrentUserUsername(string newUsername)
+string getCurrentUserStatus(int userID)
+bool setCurrentUserStatus(string newStatus)
+string getCurrentUserEmail()
+bool setCurrentUserEmail(string newEmail)
+Location getCurrentUserLocation()
+bool setCurrentUserLocation(string city, string state, string zip)
+Friend[] getCurrentUserFriends()
+Game[] getCurrentUserGames()
+bool addGame(Game newGame)
+bool removeGame(Game gameToRemove)
+bool blockUser(int userID)
+bool unblockUser(int userID)
+bool acceptFriendRequest(int acceptedID)
+bool declineOrDeleteFriendRequest(int toDecline)
 
-##JavaScript AJAX Library Interface    
-    int getCurrentUserID()
-    string getCurrentUserAlias()
-    bool setCurrentUserAlias(string alias)
-    string getCurrentUserUserName(int userID)
-    bool setCurrentUserUsername(string newUsername)
-    string getCurrentUserStatus(int userID)
-    bool setCurrentUserStatus(string newStatus)
-    string getCurrentUserEmail()
-    bool setCurrentUserEmail(string newEmail)
-    Location getCurrentUserLocation()
-    bool setCurrentUserLocation(string city, string state, string zip)
-    Friend[] getCurrentUserFriends()
-    Game[] getCurrentUserGames()
-    bool addGame(Game newGame)
-    bool removeGame(Game gameToRemove)
-    bool blockUser(int userID)
-    bool unblockUser(int userID)
-    bool acceptFriendRequest(int acceptedID)
-    bool declineOrDeleteFriendRequest(int toDecline)
-    
-    Custom Objects Formats Defined Below 
-    Game: {string gameID, string developer, string platform, string genre, string type}
-    Location: {string city, string state, string zipcode}
-    Friend: {int id, string alias, string username, string status, string availability, string email, Location location, Game[] games}
+Custom Objects Formats Defined Below 
+Game: {string gameID, string developer, string platform, string genre, string type}
+Location: {string city, string state, string zipcode}
+Friend: {int id, string alias, string username, string status, string availability, string email, Location location, Game[] games}
+```
