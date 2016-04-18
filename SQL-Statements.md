@@ -1,3 +1,5 @@
+
+```
 /*
 has 0-many of games
 has 0-many ‘friends’
@@ -169,3 +171,4 @@ SELECT friend_id AS uid, user.alias AS blocked FROM relationship
 JOIN user ON relationship.friend_id = user.user_id
 WHERE relationship.user_id=? AND type=3
 ORDER BY blocked;
+```
